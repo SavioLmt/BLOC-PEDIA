@@ -175,6 +175,83 @@ body {
     font-weight: 900;
 }
 
+/*TECHNIQUES*/
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-bottom: 70px;
+}
+
+.tech {
+    padding: 30px;
+    border: 2px solid var(--vert-canard);
+    border-radius: 10px;
+    background: var(--gris-perle);
+    transition: box-shadow .3s;
+}
+
+.tech h2 {
+    margin: 0 0 20px;
+    color: var(--vert-canard);
+    font-family: Georgia;
+    font-size: clamp(20px, 3vw, 30px);
+}
+
+.tech:hover {
+    box-shadow: 0 0 50px var(--vert-canard);
+}
+
+.tech ul {
+    padding-left: 20px;
+}
+
+/*TABLEAU DES COTATIONS*/
+.graduations {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: var(--gris-perle);
+}
+
+.graduations th, .graduations td {
+    padding: 15px;
+    border-bottom: 1px solid var(--turquoise);
+}
+
+.graduations th {
+    color: var(--gris-perle);
+    background: var(--bleu-petrol);
+    text-align: left;
+}
+
+.cotations h2 {
+    color: var(--vert-canard);
+}
+
+/* LIENS EXTERNES ET SÉCURITÉ */
+.externe-list {
+    display: grid;
+    gap: 20px;
+    list-style: none;
+}
+
+.externe-list a {
+    display: block;
+    padding: 25px;
+    border: 1px solid var(--vert-canard);
+    color: var(--vert-canard);
+    background: var(--gris-perle);
+    text-decoration: none;
+    font-weight: 800;
+    transition: .2s ease;
+}
+
+.externe-list a:hover {
+    color: var(--gris-perle);
+    background: var(--turquoise);
+}
+
 /*PAGES SECONDAIRES*/
 .page-intro, .content {
     width: 90%;
@@ -205,20 +282,10 @@ body {
     margin: 30px 0 70px;
 }
 
-.split-media {
-    min-height: 400px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-}
-
 .split-media img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-}
-
-.split-text {
-    padding: 12px 0;
 }
 
 .split-text h2 {
@@ -229,9 +296,8 @@ body {
 .notice {
     padding: 20px 25px;
     border-left: 5px solid var(--rouge-bordeaux);
-    background: #d5d9d7;
+    background: var(--turquoise);
 }
-
 
 /*ÉQUIPEMENTS*/
 .equipment-grid {
@@ -269,85 +335,6 @@ body {
 
 .equipment-card:hover .equipment-description {
     opacity: 1;
-}
-
-
-/*TECHNIQUES*/
-.tech-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-    margin-bottom: 70px;
-}
-
-.tech {
-    padding: 30px;
-    border: 2px solid var(--vert-canard);
-    border-radius: 10px;
-    background: var(--gris-perle);
-    transition: box-shadow .3s ease;
-}
-
-.tech h2 {
-    margin: 0 0 20px;
-    color: var(--vert-canard);
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: clamp(22px, 3vw, 30px);
-}
-
-.tech:hover {
-    box-shadow: 0 0 50px var(--vert-canard);
-}
-
-.tech ul {
-    padding-left: 20px;
-}
-
-/*TABLEAU DES COTATIONS*/
-.graduations {
-    width: 100%;
-    margin-top: 20px;
-    border-collapse: collapse;
-    background: var(--gris-perle);
-}
-
-.graduations th, .graduations td {
-    padding: 15px;
-    border-bottom: 1px solid var(--turquoise);
-    text-align: left;
-}
-
-.graduations th {
-    color: var(--gris-perle);
-    background: var(--bleu-petrol);
-}
-
-.cotations h2 {
-    color: var(--vert-canard);
-}
-
-/* LIENS EXTERNES ET SÉCURITÉ */
-.externe-list {
-    display: grid;
-    gap: 20px;
-    padding: 0;
-    list-style: none;
-}
-
-.externe-list a {
-    display: block;
-    padding: 25px;
-    border: 1px solid var(--vert-canard);
-    color: var(--vert-canard);
-    background: var(--gris-perle);
-    text-decoration: none;
-    font-weight: 800;
-    transition: .2s ease;
-}
-
-.externe-list a:hover {
-    color: white;
-    background: var(--turquoise);
 }
 
 /*PIED DE PAGE*/
