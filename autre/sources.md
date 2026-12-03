@@ -24,6 +24,7 @@ https://codingfantasy.com/games/flexboxadventure
 
 clamp()
 https://www.w3schools.com/cssref/func_clamp.php
+clamp(valeur_minimale, valeur_souhaitée, valeur_maximale);
 
 
 grid-template-columns:
