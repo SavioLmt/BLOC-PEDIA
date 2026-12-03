@@ -27,7 +27,6 @@ body {
 
 .header-in {
     width: 90%;
-    max-width: 1200px;
     min-height: 75px;
     margin: auto;
     display: flex;
@@ -40,16 +39,6 @@ body {
     text-decoration: none;
     font-size: 20px;
     font-weight: 900;
-    white-space: nowrap;
-}
-
-.menu-toggle {
-    display: none;
-    padding: 8px 12px;
-    border: 1px solid var(--gris-perle);
-    border-radius: 5px;
-    color: var(--gris-perle);
-    background: transparent;
 }
 
 .nav ul {
@@ -68,6 +57,15 @@ body {
     background: var(--turquoise);
 }
 
+/*MENU RESPONSIVE*/
+#menu-toggle {
+    display: none;
+}
+
+.menu-toggle {
+    display: none;
+}
+
 /*PAGE D'ACCUEIL*/
 .hero {
     background: url('image/fond mur_bloc.jpg') center 50% / cover ;
@@ -76,7 +74,6 @@ body {
 .hero-content {
     width: 90%;
     max-width: 1200px;
-    margin: auto;
     padding: clamp(25px, 6vw, 80px);
 }
 
@@ -87,21 +84,21 @@ body {
 
 .hero h1 {
     max-width: 700px;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: georgia;
     font-size: clamp(30px, 5vw, 90px);
 }
 
 .hero p {
     font-size: clamp(15px, 2vw, 20px);
     height: auto;
-    display: inline-block;
     color: var(--turquoise);
 }
 
 .button {
-    display: inline-block;
     padding: 20px;
     border: 2px solid var(--bleu-petrol);
+    display: block;
+    width: fit-content;
     color: var(--gris-perle);
     background: var(--bleu-petrol);
     text-decoration: none;
@@ -134,7 +131,7 @@ body {
 
 .intro-grid h2, .section-heading h2, .content h2 {
     margin: 20px;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: georgia;
     font-size: clamp(25px, 4vw, 50px);
 }
 
@@ -194,7 +191,7 @@ body {
 .tech h2 {
     margin: 0 0 20px;
     color: var(--vert-canard);
-    font-family: Georgia;
+    font-family: georgia;
     font-size: clamp(20px, 3vw, 30px);
 }
 
@@ -244,7 +241,7 @@ body {
     background: var(--gris-perle);
     text-decoration: none;
     font-weight: 800;
-    transition: .2s ease;
+    transition: .2s;
 }
 
 .externe-list a:hover {
@@ -266,12 +263,18 @@ body {
 
 .page-intro h1 {
     color: var(--bleu-petrol);
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: georgia;
     font-size: clamp(30px, 7vw, 100px);
 }
 
 .content {
     padding-bottom: 80px;
+}
+
+.liste-àPropos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 40px;
 }
 
 .split {
@@ -328,7 +331,7 @@ body {
     justify-content: center;
     padding: 50px;
     opacity: 0;
-    transition: .5s ease;
+    transition: .5s;
     color: var(--gris-perle);
     background: var(--shadow .35);
 }
@@ -361,13 +364,16 @@ body {
 /*RESPONSIVE*/
 @media screen and (max-width: 780px) {
     .header-in {
-        width: 90%;
-        min-height: 65px;
         flex-wrap: wrap;
-        padding: 0;
     }
 
     .menu-toggle {
+        display: block;
+        cursor: pointer;
+        color: var(--gris-perle);
+    }
+    
+    #menu-toggle:checked ~ .nav {
         display: block;
     }
 

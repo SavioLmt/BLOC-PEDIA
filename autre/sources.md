@@ -1,3 +1,6 @@
+petit texte pour expliquer le site (ChatGPT)
+###
+
 sans-serif font : 
 https://madegooddesigns.com/best-sans-serif-fonts/
 
