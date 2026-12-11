@@ -132,6 +132,7 @@ body {
     width: 100%;
     max-width: 100%;
     height: auto;
+    filter: grayscale(1);
 }
 
 .section-heading {
@@ -142,8 +143,6 @@ body {
     align-items: end;
     justify-content: space-between;
 }
-
-
 
 /*TECHNIQUES*/
 .tech-grid {
@@ -424,7 +423,7 @@ body {
     }
 
     .intro-grid {
-        margin: 54px auto;
+        margin: 50px auto;
     }
 
     .section-heading {

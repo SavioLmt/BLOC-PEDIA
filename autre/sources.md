@@ -1,24 +1,19 @@
 petit texte pour expliquer le site (ChatGPT)
+
 ###
 
-sans-serif font : 
-https://madegooddesigns.com/best-sans-serif-fonts/
-
-
 : root{
-    var(--color)
-    ou
-    --primary-color: #ffffff;
+var(--color)
+ou
+--primary-color: #ffffff;
 }
 https://www.w3schools.com/css/css3_variables.asp
 
+Prettier - Code formatter (extension VS): -> mise à niveau en terme d'espacement
+esbenp.prettier-vscode
+https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 
-box-shadow: inset 0px 0px 12px -28px rgba(0, 0, 0, 1.00);
-border-radius: 35px;
-https://www.w3schools.com/tools/tool_css_shadow.php
-
-
-flex-box : 
+flex-box :
 https://flexboxfroggy.com/#fr
 https://codingfantasy.com/games/flexboxadventure
 
@@ -26,18 +21,23 @@ clamp()
 https://www.w3schools.com/cssref/func_clamp.php
 clamp(valeur_minimale, valeur_souhaitée, valeur_maximale);
 
-
 grid-template-columns:
 https://www.w3schools.com/cssref/pr_grid-template-columns.php
-
 
 aria-current="page"
 https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-current
 
-
-effet image 
+effet image :
 https://web-eau.net/blog/15-effets-css3-pour-vos-images
 
+~ -> CSS (Combinateur de frères suivants)
+https://www.w3schools.com/cssref/sel_gen_sibling.php
+
+accent lettre majuscule :
+google
+
+Icone 3 barre menu :
+L'icône à trois barres horizontales (☰) s'appelle le menu hamburger (ou menu burger / menu latéral). Elle sert à ouvrir un menu de navigation caché pour gagner de la place, surtout sur mobile. (google AI recherche)
 
 #Sources textes : (chatgpt)
 Chaussons
