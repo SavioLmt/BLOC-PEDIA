@@ -248,12 +248,12 @@ body {
 
 .equipment-description {
     position: absolute;
-    inset: 0;
+    top: 0;
     padding: 50px;
     opacity: 0;
     transition: .5s;
     color: var(--gris-perle);
-    background: var(--shadow .35);
+    background: var(--shadow .1);
 }
 
 .equipment-card:hover .equipment-description {
@@ -329,7 +329,6 @@ body {
 .split-media img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
 }
 
 .split-text h2 {
