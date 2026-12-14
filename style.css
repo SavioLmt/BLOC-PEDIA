@@ -71,7 +71,7 @@ body {
 
 /*PAGE D'ACCUEIL*/
 .hero {
-    background: url('image/fond_mur_bloc.jpg') center 50% / cover ;
+    background: url('image/fond_mur_bloc.jpg') center / cover ;
 }
 
 .hero-content {
@@ -129,7 +129,6 @@ body {
 
 .intro-grid img {
     width: 100%;
-    height: auto;
     filter: grayscale(1);
 }
 
@@ -350,7 +349,7 @@ body {
 
 .split-media {
     grid-column: 2;
-    grid-row: 1 / 3;
+    grid-row: span 3;
 }
 
 /*PIED DE PAGE*/
@@ -371,7 +370,6 @@ body {
 
 .footer-img {
     width: 100px;
-    max-width: 100%;
 }
 
 /*RESPONSIVE*/
@@ -382,7 +380,7 @@ body {
 
     .menu-toggle {
         display: block;
-        cursor: grab;
+        cursor: pointer;
         color: var(--gris-perle);
     }
     
