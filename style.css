@@ -96,7 +96,7 @@ body {
     font-weight: 900;
 }
 
-.button, .button2, .button3 {
+.button {
     padding: 20px;
     border: 2px solid var(--bleu-petrol);
     display: block;
@@ -107,7 +107,7 @@ body {
     transition: .5s;
 }
 
-.button:hover, .button2:hover, .button3:hover {
+.button:hover {
     background: transparent;
 }
 
@@ -362,7 +362,7 @@ body {
 .footer-in {
     width: 90%;
     max-width: 1200px;
-    min-height: 90px;
+    min-height: 100px;
     margin: auto;
     display: flex;
     align-items: center;
@@ -375,14 +375,14 @@ body {
 }
 
 /*RESPONSIVE*/
-@media screen and (max-width: 780px) {
+@media screen and (max-width: 800px) {
     .header-in {
         flex-wrap: wrap;
     }
 
     .menu-toggle {
         display: block;
-        cursor: pointer;
+        cursor: grab;
         color: var(--gris-perle);
     }
     
